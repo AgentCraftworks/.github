@@ -240,7 +240,7 @@ After every correction, update agent instruction files so agents don't repeat mi
 
 ### General
 
-- **Env vars**: `GH_*` prefix (NOT `GITHUB_*` which is reserved by GitHub Actions)
+- **Env vars**: Use `GH_*` for custom names; retain `GITHUB_TOKEN` where the consuming tool expects it.
 - **GitHub API**: Use `octokit.request()`, NOT `.rest.*` methods (Octokit v16+)
 - **Types**: Use `unknown` over `any`, strict null checks enabled
 - **Error Handling**: Graceful try/catch; structured error logging with context
