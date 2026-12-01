@@ -52,7 +52,7 @@ When working with GitHub Actions workflows (`.github/workflows/`):
 - If you hit 403: Stop immediately, report reset time, pause
 
 ## Coding Conventions
-- **Env vars**: `GH_*` prefix (NOT `GITHUB_*` — reserved by GitHub Actions)
+- **Env vars**: Use `GH_*` for custom names; retain `GITHUB_TOKEN` where the consuming tool expects it.
 - **GitHub API**: Use `octokit.request()`, NOT `.rest.*` methods
 - **Types**: Use `unknown` over `any`, strict null checks
 - **Logging**: Structured `{ msg, key: value }` pattern
