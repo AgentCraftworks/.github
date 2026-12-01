@@ -192,8 +192,8 @@ gh api repos/OWNER/REPO/git/trees/main?recursive=1 --jq '.tree[] | select(.type=
 Use git worktrees to run 3-5 parallel agent sessions:
 
 ```bash
-git worktree add ../MyRepo-security feature/security-hardening
-git worktree add ../MyRepo-docs feature/documentation-update
+git worktree add ../MyRepo-security feat/security-hardening
+git worktree add ../MyRepo-docs feat/documentation-update
 ```
 
 **Benefits**: 3-5x productivity, zero context switching, independent environments.
@@ -240,7 +240,7 @@ After every correction, update agent instruction files so agents don't repeat mi
 
 ### General
 
-- **Env vars**: `GH_*` prefix (NOT `GITHUB_*` which is reserved by GitHub Actions)
+- **Env vars**: Use `GH_*` for custom names; retain `GITHUB_TOKEN` where the consuming tool expects it.
 - **GitHub API**: Use `octokit.request()`, NOT `.rest.*` methods (Octokit v16+)
 - **Types**: Use `unknown` over `any`, strict null checks enabled
 - **Error Handling**: Graceful try/catch; structured error logging with context
@@ -256,7 +256,7 @@ After every correction, update agent instruction files so agents don't repeat mi
 
 ## Contributing Standards
 
-1. Create feature branch: `feat/*` or `feature/*`
+1. Create feature branch: `feat/*` or `feature/*`; use `feat/*` in this repository to match branch-quality CI filters.
 2. Use git worktrees for parallel development (see best practices)
 3. Open PR with agent labels for review routing
 4. Address feedback from assigned agents
