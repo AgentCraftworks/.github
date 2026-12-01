@@ -192,7 +192,7 @@ gh api repos/OWNER/REPO/git/trees/main?recursive=1 --jq '.tree[] | select(.type=
 Use git worktrees to run 3-5 parallel agent sessions:
 
 ```bash
-git worktree add ../MyRepo-security feature/security-hardening
+git worktree add ../MyRepo-security feat/security-hardening
 git worktree add ../MyRepo-docs feature/documentation-update
 ```
 
