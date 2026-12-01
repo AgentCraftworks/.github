@@ -193,7 +193,7 @@ Use git worktrees to run 3-5 parallel agent sessions:
 
 ```bash
 git worktree add ../MyRepo-security feat/security-hardening
-git worktree add ../MyRepo-docs feature/documentation-update
+git worktree add ../MyRepo-docs feat/documentation-update
 ```
 
 **Benefits**: 3-5x productivity, zero context switching, independent environments.
