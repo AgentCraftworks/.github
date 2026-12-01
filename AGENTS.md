@@ -256,7 +256,7 @@ After every correction, update agent instruction files so agents don't repeat mi
 
 ## Contributing Standards
 
-1. Create feature branch: `feat/*` or `feature/*`
+1. Create feature branch: `feat/*` or `feature/*`; use `feat/*` in this repository to match branch-quality CI filters.
 2. Use git worktrees for parallel development (see best practices)
 3. Open PR with agent labels for review routing
 4. Address feedback from assigned agents
